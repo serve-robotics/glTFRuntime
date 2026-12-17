@@ -1,0 +1,18 @@
+#  Default Security Classification:
+#  * System Criticality: Safety Critical
+#  * Network Exposure: Critical
+#  * Personally Identifiable Information: Yes
+#  * Sensitive Information: Yes
+#
+#  (please add path-specific classification to override the default setting)
+
+* SCS:1.0/SC:S/NE:C/PII:Y/SI:Y
+
+# glTFRuntime: third-party Unreal Engine plugin (fork of rdeioris/glTFRuntime) for
+# loading glTF assets in the simulator; not shipped to robots or customers.
+/Config/                        SCS:1.0/SC:N/NE:L/PII:N/SI:N
+/Content/                       SCS:1.0/SC:N/NE:L/PII:N/SI:N
+/Resources/                     SCS:1.0/SC:N/NE:L/PII:N/SI:N
+/Source/                        SCS:1.0/SC:N/NE:L/PII:N/SI:N
+
+.github/workflows/security*     SCS:1.0/SC:M/NE:H/PII:Y/SI:Y
