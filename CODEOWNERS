@@ -1,0 +1,7 @@
+# Default owner
+*                               @serve-robotics/simulation
+
+# Security baseline
+SEC-*                           @serve-robotics/security
+.github/workflows/security*     @serve-robotics/security
+CODEOWNERS                      @serve-robotics/security
